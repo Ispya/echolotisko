@@ -1,0 +1,14 @@
+# Godot 4+ cache and local data
+.godot/
+
+# Godot 3+ cache and export presets
+.import/
+export.cfg
+export_presets.cfg
+
+# OS and temporary editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
